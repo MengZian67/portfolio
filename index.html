@@ -3,29 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Home | Your Name</title>
+  <title>Home | Loue Jay Montebon — STU Portfolio</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <nav>
-      <ul>
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+    <div class="nav-container">
+      <a class="brand" href="index.html">Loue Jay <span>STU</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
+
   <main>
-    <section class="intro">
-      <h1>Hi, I'm Loue Jay Montebon</h1>
-      <p>I’m a student at STU, learning to build websites with HTML and CSS.</p>
-      <a class="button" href="projects.html">See my projects</a>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="badge">Shu-Te University • Kaohsiung, Taiwan</span>
+        <h1>Hi, I'm Loue Jay Montebon</h1>
+        <p>I am an undergraduate student at <strong>Shu-Te University (樹德科技大學)</strong>, learning modern web development, responsive UI design, and digital media in Yanchao District, Kaohsiung.</p>
+        <div class="button-group">
+          <a class="button" href="projects.html">Explore My Projects</a>
+          <a class="button secondary" href="about.html">About My STU Journey</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=900&q=80" alt="University campus buildings surrounded by trees">
+      </div>
+    </section>
+
+    <section>
+      <h2>Life &amp; Learning at Shu-Te University</h2>
+      <p>Founded in 1997 in Kaohsiung, Shu-Te University is known for its creative design culture, modern technology programs, and welcoming international community.</p>
+      
+      <div class="grid">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Laptop displaying clean web development code">
+          <div class="card-body">
+            <span class="card-tag">Web Development</span>
+            <h3>Modern Front-End</h3>
+            <p>Building accessible, mobile-first websites with semantic HTML5, CSS Grid, Flexbox, and clean Git workflows.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=80" alt="Students collaborating on a university campus">
+          <div class="card-body">
+            <span class="card-tag">Campus Culture</span>
+            <h3>Global Campus</h3>
+            <p>Studying alongside local and international students in Yanchao District while exploring Taiwanese culture and language.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=80" alt="Modern university library interior with books">
+          <div class="card-body">
+            <span class="card-tag">Resources</span>
+            <h3>STU Library &amp; Labs</h3>
+            <p>Utilizing Shu-Te University's digital labs, design studios, and library spaces to collaborate and build coursework.</p>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
+
   <footer>
-    <p>© 2026 Loue Jay Montebon</p>
+    <p>© 2026 <span>Loue Jay Montebon</span> • Shu-Te University (樹德科技大學)</p>
   </footer>
 </body>
 </html>

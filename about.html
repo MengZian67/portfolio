@@ -3,37 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About | Your Name</title>
+  <title>About | Loue Jay Montebon</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header>
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html" aria-current="page">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
+    <div class="nav-container">
+      <a class="brand" href="index.html">Loue Jay <span>STU</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
+
   <main>
-    <h1>About me</h1>
-    <section>
-      <h2>Who I am</h2>
-      <p>I am a student at STU. I am learning to build websites, and I want to keep improving my coding skills.</p>
+    <section class="split-section">
+      <div>
+        <span class="badge">Student Profile</span>
+        <h1>About Me &amp; Shu-Te University</h1>
+        <p>Hello! I'm <strong>Loue Jay Montebon</strong>, a student at <strong>Shu-Te University (STU)</strong> located in Yanchao District, Kaohsiung City, Taiwan.</p>
+        <p>At STU, I am developing a strong foundation in web technologies, visual design principles, and problem-solving. My goal is to create clean, user-friendly websites that work seamlessly across phones, tablets, and desktop computers.</p>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="Students working together with laptops at a desk">
+      </div>
     </section>
+
     <section>
-      <h2>Skills</h2>
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
+      <h2>Why Shu-Te University?</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">Location</span>
+            <h3>Yanchao, Kaohsiung</h3>
+            <p>Situated on Hengshan Road in Kaohsiung, STU offers a scenic, green campus environment designed for focused study and creativity.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">Curriculum</span>
+            <h3>Hands-On Practice</h3>
+            <p>Courses emphasize real-world projects—from coding responsive web portfolios from scratch to deploying live sites on GitHub Pages.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <span class="card-tag">Growth</span>
+            <h3>Continuous Learning</h3>
+            <p>Beyond coding, I enjoy photography composition, graphic design, and improving my Traditional Chinese communication skills.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills &amp; Tools</h2>
+      <p>Technologies and tools I use for my university coursework and personal web builds:</p>
+      <ul class="skill-tags">
+        <li>Semantic HTML5</li>
+        <li>Modern CSS3 (Grid &amp; Flexbox)</li>
+        <li>Responsive Web Design</li>
+        <li>JavaScript Basics</li>
+        <li>Git &amp; GitHub Pages</li>
+        <li>Adobe Photoshop</li>
+        <li>Adobe Illustrator</li>
       </ul>
     </section>
   </main>
+
   <footer>
-    <p>© 2026 Your Name</p>
+    <p>© 2026 <span>Loue Jay Montebon</span> • Shu-Te University (樹德科技大學)</p>
   </footer>
 </body>
 </html>
