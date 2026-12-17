@@ -1034,3 +1034,11 @@ body.dark {
     padding-top: 0;
   }
 }
+
+.card-img,
+.hero-image img,
+.split-section img,
+.cover-photo,
+.profile-pic {
+  cursor: zoom-in;
+}
