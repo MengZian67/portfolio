@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Plaza &amp; Steps | Shu-Te University</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="image/Shu-Te University emblem.png" alt="Shu-Te University emblem">
+        <span>Loue Jay <strong>STU</strong></span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode">🌙 Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a class="breadcrumb" href="index.html">← Back to Home</a>
+
+    <section class="detail-hero">
+      <img class="detail-hero-img" src="image/Stepped plaza & buildings.jpg" alt="Shu-Te University stepped plaza and buildings">
+      <div class="detail-hero-body">
+        <span class="badge">Student Space</span>
+        <h1>Campus Plaza &amp; Steps</h1>
+        <p>Open terraces, lawn circles, and campus buildings used by students every day.</p>
+      </div>
+    </section>
+
+    <div class="detail-content">
+      <section class="detail-block">
+        <h2>Where Campus Life Comes Together</h2>
+        <p>If the lake is the heart of Shu-Te University, the Campus Plaza and tiered steps are its pulse. Featuring sweeping curved terraces, circular green lawns, and direct pathways connecting surrounding academic buildings, this open-air amphitheater was built to be more than just a walkway—it is the university’s living room.</p>
+      </section>
+
+      <section class="detail-block">
+        <h2>Design &amp; Campus Culture</h2>
+        <p>STU is widely recognized for its creative spirit, design heritage, and tight-knit student community, which has even expanded to creative showcases like the Pier-2 Art Center. That same design-forward thinking shapes the plaza itself: the stepped architecture naturally invites people to gather, sit, and look outward toward a shared focal point. Over the years, it has evolved into the central crossroads where students from Engineering, Design, Management, Humanities, and Health Sciences cross paths every day.</p>
+      </section>
+
+      <section class="detail-block">
+        <h2>Why Students Love It</h2>
+        <ul class="detail-list">
+          <li><strong>Built for Community:</strong> From student club fairs and acoustic performances to spontaneous study chats between classes, there is always something happening around the plaza.</li>
+          <li><strong>Easy Access Everywhere:</strong> Centrally positioned among key campus buildings, the terraces make navigating between classes, student activity offices, and common areas effortless.</li>
+          <li><strong>Energy You Can Feel:</strong> On breezy Kaohsiung afternoons, the steps fill with students sharing snacks, rehearsing presentations, and soaking up the vibrant atmosphere that defines STU.</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="detail-nav">
+      <a class="button secondary" href="campus-lake.html">← Previous: Campus Lake &amp; Fountain</a>
+      <a class="button" href="recreation-athletics.html">Next: Recreation &amp; Athletics →</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 <span>Loue Jay Montebon</span> • Shu-Te University (樹德科技大學)</p>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <script>
+    const themeBtn = document.getElementById("themeToggle");
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark");
+      themeBtn.textContent = "☀️ Light";
+    }
+    themeBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+      const isDark = document.body.classList.contains("dark");
+      themeBtn.textContent = isDark ? "☀️ Light" : "🌙 Dark";
+      localStorage.setItem("theme", isDark ? "dark" : "light");
+    });
+
+    const backBtn = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      backBtn.classList.toggle("show", window.scrollY > 250);
+    });
+    backBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  </script>
+</body>
+</html>

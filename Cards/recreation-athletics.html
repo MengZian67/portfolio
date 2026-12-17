@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recreation &amp; Athletics | Shu-Te University</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="image/Shu-Te University emblem.png" alt="Shu-Te University emblem">
+        <span>Loue Jay <strong>STU</strong></span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode">🌙 Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a class="breadcrumb" href="index.html">← Back to Home</a>
+
+    <section class="detail-hero">
+      <img class="detail-hero-img" src="image/Recreation & Athletics building.jpg" alt="Shu-Te University Recreation and Athletics building">
+      <div class="detail-hero-body">
+        <span class="badge">Facilities</span>
+        <h1>Recreation &amp; Athletics</h1>
+        <p>Campus recreation and fitness facilities supporting active student life at STU.</p>
+      </div>
+    </section>
+
+    <div class="detail-content">
+      <section class="detail-block">
+        <h2>Fueling an Active, Balanced Student Lifestyle</h2>
+        <p>University life isn’t just about what happens inside the classroom—it is also about staying energized, building resilience, and making lifelong friends through movement. At Shu-Te University, comprehensive indoor and outdoor athletic facilities make it easy to stay active, try something new, or compete at a high level.</p>
+      </section>
+
+      <section class="detail-block">
+        <h2>Facilities &amp; Athletic Spirit</h2>
+        <p>STU invests heavily in promoting campus-wide sports culture and hosting major intercollegiate competitions, including the National Collegiate Pickleball Championship and the Shu-Te Chaoli Cup National Badminton Championship. Whether you are a casual gym-goer or a dedicated athlete, the campus offers an impressive lineup of dedicated spaces:</p>
+        <ul class="detail-list">
+          <li><strong>Wenhui Hall Recreation &amp; Sports Center:</strong> Equipped with a modern fitness and weight-training room, spinning studio, dance studio, martial arts/combat classroom, and TRX training space.</li>
+          <li><strong>Unique Indoor Diving Pool:</strong> Home to Taiwan’s only on-campus 6-meter-deep indoor diving pool and an SSI International Diving School certification center.</li>
+          <li><strong>North Campus Comprehensive Sports Field:</strong> Features four basketball courts, two volleyball courts, hard-court and clay tennis courts, a softball field, and an archery range.</li>
+          <li><strong>Indoor Gymnasium:</strong> Dedicated courts for badminton, table tennis, and large-scale collegiate tournaments.</li>
+        </ul>
+      </section>
+
+      <section class="detail-block">
+        <h2>Why Students Love It</h2>
+        <ul class="detail-list">
+          <li><strong>Something for Every Level:</strong> Try a beginner-friendly fitness or dance class, play a pickup game of basketball after class, or train for an international diving certification without ever leaving campus.</li>
+          <li><strong>A Thriving Event Culture:</strong> STU’s role as a host for nationwide collegiate tournaments brings exciting energy, school pride, and opportunities to connect with student-athletes from across Taiwan.</li>
+          <li><strong>Built for Well-Being:</strong> Easy access to quality sports and recreation spaces helps students clear their minds, manage exam stress, and build healthy habits that last well beyond graduation.</li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="detail-nav">
+      <a class="button secondary" href="campus-plaza.html">← Previous: Campus Plaza &amp; Steps</a>
+      <a class="button" href="index.html">Back to Home →</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 <span>Loue Jay Montebon</span> • Shu-Te University (樹德科技大學)</p>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <script>
+    const themeBtn = document.getElementById("themeToggle");
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark");
+      themeBtn.textContent = "☀️ Light";
+    }
+    themeBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+      const isDark = document.body.classList.contains("dark");
+      themeBtn.textContent = isDark ? "☀️ Light" : "🌙 Dark";
+      localStorage.setItem("theme", isDark ? "dark" : "light");
+    });
+
+    const backBtn = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      backBtn.classList.toggle("show", window.scrollY > 250);
+    });
+    backBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  </script>
+</body>
+</html>
