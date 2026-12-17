@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Website &amp; GitHub Pages | Learning Journey</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="image/Shu-Te University emblem.png" alt="Shu-Te University emblem">
+        <span>Loue Jay <strong>STU</strong></span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode">🌙 Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a class="breadcrumb" href="about.html">← Back to About</a>
+
+    <section class="detail-hero">
+      <img class="detail-hero-img" src="image/Campus collage view.jpg" alt="Shu-Te University campus collage view">
+      <div class="detail-hero-body">
+        <span class="badge">2026 • Milestone 2</span>
+        <h1>Portfolio Website &amp; GitHub Pages</h1>
+        <p>Designed a 4-page Shu-Te University showcase with responsive grids, dark mode, image lightbox, and live Git deployment.</p>
+      </div>
+    </section>
+
+    <div class="detail-content">
+      <section class="detail-block">
+        <h2>From Local Code to a Live Web Experience</h2>
+        <p>Learning how code works in the classroom is exciting, but nothing compares to the feeling of shipping a complete, working website that anyone in the world can visit. For my second milestone of 2026, I challenged myself to bring everything I had learned together into one cohesive, real-world project: a 4-page Shu-Te University showcase and personal portfolio, designed, coded, and deployed completely from scratch.</p>
+      </section>
+
+      <section class="detail-block">
+        <h2>The Story Behind the Project</h2>
+        <p>I didn’t want this to feel like just another required class submission sitting forgotten on a hard drive. I wanted to build a living space that represents both who I am—Loue Jay Montebon, a dedicated student learning web development and design—and the vibrant campus community I walk through every day at Shu-Te University.</p>
+        <p>Planning out four distinct pages (Home, About, Projects, and Contact) pushed me to think like both a designer and a developer. I spent time mapping out how visitors would move between sections, how information should be grouped into scannable cards, and how interactive touches could make the site feel genuinely engaging. I implemented responsive CSS grids for campus photography, built a Dark/Light mode toggle so visitors can browse comfortably in any lighting, and added a clickable image lightbox that lets users view campus highlights up close without leaving the page.</p>
+        <p>Finally, I took the project beyond my local computer by publishing it live using Git and GitHub Pages. Learning to track changes with version control, organize clean commits, and push updates to a live repository transformed how I view software development—teaching me the exact workflow used by modern web teams to maintain and ship real products.</p>
+      </section>
+
+      <section class="detail-block">
+        <h2>Highlights &amp; Engineering Takeaways</h2>
+        <ul class="detail-list">
+          <li><strong>Cohesive Multi-Page Architecture:</strong> Designing four connected pages taught me how to maintain consistent navigation, branding, and layout rhythm across an entire website rather than a single isolated page.</li>
+          <li><strong>Thoughtful User-Centered Features:</strong> Adding a Dark/Light theme switcher and an interactive image lightbox turned a static showcase into a modern, responsive experience that puts visitor comfort first.</li>
+          <li><strong>Hands-On Version Control &amp; Deployment:</strong> Using Git and GitHub Pages bridged the gap between writing code locally and managing a live website—giving me practical experience tracking revisions and deploying updates with confidence.</li>
+          <li><strong>A Platform Built to Grow:</strong> This portfolio isn’t a finished endpoint; it is a flexible foundation that I can continuously expand as I take on new courses, sharpen my JavaScript and front-end skills, and build more ambitious projects.</li>
+        </ul>
+      </section>
+
+      <section class="detail-block">
+        <h2>Looking Ahead</h2>
+        <p>Building and launching this website proved to me that curiosity paired with consistent practice leads to real results. Every card, grid, and interactive feature on this site reflects my commitment to writing cleaner code, designing with empathy, and continuously leveling up my craft as I grow here at Shu-Te University.</p>
+      </section>
+    </div>
+
+    <div class="detail-nav">
+      <a class="button secondary" href="milestone-html-css.html">← Previous: Foundations of HTML &amp; CSS</a>
+      <a class="button" href="about.html">Back to About →</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 <span>Loue Jay Montebon</span> • Shu-Te University (樹德科技大學)</p>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <script>
+    const themeBtn = document.getElementById("themeToggle");
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark");
+      themeBtn.textContent = "☀️ Light";
+    }
+    themeBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+      const isDark = document.body.classList.contains("dark");
+      themeBtn.textContent = isDark ? "☀️ Light" : "🌙 Dark";
+      localStorage.setItem("theme", isDark ? "dark" : "light");
+    });
+
+    const backBtn = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      backBtn.classList.toggle("show", window.scrollY > 250);
+    });
+    backBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  </script>
+</body>
+</html>

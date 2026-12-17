@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foundations of HTML &amp; CSS | Learning Journey</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a class="brand" href="index.html">
+        <img class="brand-logo" src="image/Shu-Te University emblem.png" alt="Shu-Te University emblem">
+        <span>Loue Jay <strong>STU</strong></span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode">🌙 Dark</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <a class="breadcrumb" href="about.html">← Back to About</a>
+
+    <section class="detail-hero">
+      <img class="detail-hero-img" src="image/Campus aerial & emblem view.jpg" alt="Shu-Te University campus aerial and emblem view">
+      <div class="detail-hero-body">
+        <span class="badge">2026 • Milestone 1</span>
+        <h1>Foundations of HTML &amp; CSS</h1>
+        <p>Structured semantic pages (<code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>footer</code>) and learned mobile-first CSS styling.</p>
+      </div>
+    </section>
+
+    <div class="detail-content">
+      <section class="detail-block">
+        <h2>Building the Blueprint of the Modern Web</h2>
+        <p>Every great digital experience begins with a clean, thoughtful foundation. When I started my web development coursework at Shu-Te University (樹德科技大學) in Kaohsiung, Taiwan, I quickly realized that building a website is a lot like architecture: before you ever think about paint colors or decorative lighting, you need a solid structural blueprint that holds everything together. Milestone 1 represents the moment I stopped looking at websites merely as a user and started understanding how they are engineered from the ground up.</p>
+      </section>
+
+      <section class="detail-block">
+        <h2>The Journey &amp; Process</h2>
+        <p>At the beginning, my focus was on writing clean, meaningful semantic HTML5 rather than just placing text inside generic boxes. I learned to carefully organize every page using purposeful structural landmarks—such as <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code>, and <code>&lt;footer&gt;</code>—so that browsers, search engines, and assistive technologies can all understand the hierarchy of my content.</p>
+        <p>Once the skeleton was in place, I stepped into the world of modern CSS3—exploring Flexbox, CSS Grid, and custom CSS variables. Rather than designing only for a wide laptop monitor and hoping it would shrink nicely, I committed to a mobile-first styling workflow. By crafting the layout, spacing, and typography for smaller smartphone screens first and then progressively enhancing the experience for tablets and desktops, I learned how to build interfaces that feel natural, balanced, and effortless to read no matter what device a visitor is holding.</p>
+      </section>
+
+      <section class="detail-block">
+        <h2>Key Skills &amp; What This Foundation Means</h2>
+        <ul class="detail-list">
+          <li><strong>Semantic Structure &amp; Accessibility:</strong> Using proper HTML5 tags gives every page a clear, logical outline that makes my code easier to maintain, improves readability, and creates a more inclusive experience for all users.</li>
+          <li><strong>True Responsive Craftsmanship:</strong> Mastering Flexbox, Grid, and mobile-first breakpoints means my layouts don’t just "fit" on different screens—they are intentionally designed to look sharp on phones, tablets, and desktops alike.</li>
+          <li><strong>Clean, Reusable Styling:</strong> Working with CSS variables helped me establish consistent color palettes, typography scales, and spacing rules, allowing me to update an entire site’s visual identity with precision and efficiency.</li>
+          <li><strong>Problem-Solving Through Code:</strong> Debugging layout shifts, aligning navigation bars, and fine-tuning spacing taught me patience, attention to detail, and how to turn a rough visual idea into functional, dependable front-end code.</li>
+        </ul>
+      </section>
+
+      <section class="detail-block">
+        <h2>Why It Matters to You</h2>
+        <p>Anyone can copy and paste a template, but understanding the core fundamentals of HTML and CSS gives me full creative control. It allows me to build fast, lightweight, and reliable web pages without unnecessary clutter—ensuring that every visitor gets a smooth experience right from the very first click.</p>
+      </section>
+    </div>
+
+    <div class="detail-nav">
+      <a class="button secondary" href="about.html">← Back to About</a>
+      <a class="button" href="milestone-portfolio.html">Next: Portfolio Website &amp; GitHub Pages →</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 <span>Loue Jay Montebon</span> • Shu-Te University (樹德科技大學)</p>
+  </footer>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <script>
+    const themeBtn = document.getElementById("themeToggle");
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark");
+      themeBtn.textContent = "☀️ Light";
+    }
+    themeBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+      const isDark = document.body.classList.contains("dark");
+      themeBtn.textContent = isDark ? "☀️ Light" : "🌙 Dark";
+      localStorage.setItem("theme", isDark ? "dark" : "light");
+    });
+
+    const backBtn = document.getElementById("backToTop");
+    window.addEventListener("scroll", () => {
+      backBtn.classList.toggle("show", window.scrollY > 250);
+    });
+    backBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+  </script>
+</body>
+</html>
