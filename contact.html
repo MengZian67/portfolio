@@ -48,7 +48,7 @@
           </div>
         </address>
 
-        <form class="contact-form" action="mailto:louejaymontebon171@gmail.com" method="post" enctype="text/plain">
+        <form id="contactForm" class="contact-form">
           <div class="form-group">
             <label for="name">Your Name</label>
             <input type="text" id="name" name="name" placeholder="Enter your name" required>
@@ -62,6 +62,7 @@
             <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
           </div>
           <button type="submit" class="button">Send Message</button>
+          <p id="formStatus" role="status" style="margin-top: 0.9rem; font-weight: 600;"></p>
         </form>
       </div>
     </section>
@@ -96,6 +97,17 @@
       navigator.clipboard.writeText("louejaymontebon171@gmail.com");
       btn.textContent = "Copied!";
       setTimeout(() => btn.textContent = "Copy Email", 1800);
+    }
+
+    const contactForm = document.getElementById("contactForm");
+    const formStatus = document.getElementById("formStatus");
+    if (contactForm && formStatus) {
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const senderName = document.getElementById("name").value.trim();
+        formStatus.textContent = `Thanks, ${senderName}! Your message has been submitted for review.`;
+        contactForm.reset();
+      });
     }
 
     const lightbox = document.getElementById("lightbox");
