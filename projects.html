@@ -28,38 +28,75 @@
     <section>
       <span class="badge">Portfolio Work</span>
       <h1>My Projects</h1>
-      <p>Coursework and web builds connected to my time at Shu-Te University.</p>
+      <p>Coursework and web builds created during my studies at Shu-Te University.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+        <button class="filter-btn" onclick="filterProjects('web', this)">Web Dev</button>
+        <button class="filter-btn" onclick="filterProjects('campus', this)">Campus Showcase</button>
+      </div>
 
       <div class="grid">
-        <article class="card">
-          <img class="card-img" src="image/Campus collage view.jpg" alt="Shu-Te University campus collage view">
+        <article class="card" data-category="web">
+          <div class="card-img-wrap">
+            <img class="card-img" src="image/Campus collage view.jpg" alt="Shu-Te University campus collage view">
+          </div>
           <div class="card-body">
-            <span class="card-tag">HTML &amp; CSS</span>
+            <span class="card-tag">Web Development</span>
             <h2>STU Portfolio Website</h2>
-            <p>A responsive 4-page website (Home, About, Projects, Contact) built with HTML, CSS, and hosted on GitHub Pages.</p>
+            <p>A responsive 4-page website (Home, About, Projects, Contact) built with semantic HTML, CSS Grid, and hosted on GitHub Pages.</p>
+            <div class="card-links">
+              <a class="button small" href="index.html">Live Site</a>
+              <a class="button secondary small" href="https://github.com/MengZian67/portfolio" target="_blank" rel="noopener">View Code</a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
-          <img class="card-img" src="image/College of Design Building.jpg" alt="Shu-Te University College of Design Building">
+        <article class="card" data-category="campus">
+          <div class="card-img-wrap">
+            <img class="card-img" src="image/College of Design Building.jpg" alt="Shu-Te University College of Design Building">
+          </div>
           <div class="card-body">
             <span class="card-tag">Campus Showcase</span>
             <h2>Design Building &amp; Campus</h2>
-            <p>Visual layout featuring Shu-Te University's College of Design Building and campus architecture.</p>
+            <p>Visual layout featuring Shu-Te University's College of Design Building and campus architecture in Yanchao, Kaohsiung.</p>
+            <div class="card-links">
+              <a class="button small" href="index.html">Explore Home</a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
-          <img class="card-img" src="image/Stepped plaza & buildings.jpg" alt="Shu-Te University stepped plaza and buildings">
+        <article class="card" data-category="web">
+          <div class="card-img-wrap">
+            <img class="card-img" src="image/Stepped plaza & buildings.jpg" alt="Shu-Te University stepped plaza and buildings">
+          </div>
           <div class="card-body">
             <span class="card-tag">Responsive Grid</span>
             <h2>Campus Layout Study</h2>
-            <p>Testing responsive grids and card spacing across mobile, tablet, and desktop screen sizes.</p>
+            <p>A CSS Grid and Flexbox layout study testing card alignment and spacing across mobile, tablet, and desktop screens.</p>
+            <div class="card-links">
+              <a class="button small" href="about.html">See Skills</a>
+            </div>
           </div>
         </article>
       </div>
     </section>
   </main>
+
+  <script>
+    function filterProjects(category, clickedBtn) {
+      document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+      clickedBtn.classList.add('active');
+
+      document.querySelectorAll('.card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.style.display = 'flex';
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+  </script>
 
   <footer>
     <p>© 2026 <span>Loue Jay Montebon</span> • Shu-Te University (樹德科技大學)</p>
